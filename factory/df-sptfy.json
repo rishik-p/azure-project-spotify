@@ -1,0 +1,16 @@
+{
+	"name": "df-sptfy",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2660fa11-72da-4732-b912-2ecaa6ab026c",
+		"tenantId": "8112748e-aff5-430a-9a6f-0b00abd014bf"
+	}
+}
