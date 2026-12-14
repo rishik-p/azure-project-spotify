@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "df-sptfy"
+		},
+		"ls_sql_db_password": {
+			"value": ""
+		},
+		"ls_strg_acc_accountKey": {
+			"value": ""
+		},
+		"ls_sql_db_properties_typeProperties_server": {
+			"value": "sql-server12.database.windows.net"
+		},
+		"ls_sql_db_properties_typeProperties_database": {
+			"value": "db-sptfy"
+		},
+		"ls_sql_db_properties_typeProperties_userName": {
+			"value": "spidy"
+		},
+		"ls_strg_acc_properties_typeProperties_url": {
+			"value": "https://spotify1strg.dfs.core.windows.net/"
+		}
+	}
+}
