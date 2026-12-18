@@ -300,7 +300,7 @@
 															{
 																"name": "cdc",
 																"value": {
-																	"value": "@variables('current')",
+																	"value": "@activity('max_cdc').output",
 																	"type": "Expression"
 																}
 															}
